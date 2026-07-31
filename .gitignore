@@ -1,0 +1,10 @@
+# Documentos fuente privados (no publicar)
+Portfolio.pdf
+CV.pdf
+
+# OS / editores
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
