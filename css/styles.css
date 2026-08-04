@@ -138,6 +138,9 @@ h2.title{font-family:'Space Grotesk';font-size:clamp(28px,4vw,44px);font-weight:
 .about-text{flex:1}
 .about-text .lead{max-width:none;margin-bottom:14px}
 .about-extra{color:var(--txt-dim);font-size:15.5px}
+.quote-personal{margin-top:22px;padding:18px 24px;border-left:3px solid var(--accent);background:rgba(77,225,255,.05);border-radius:0 12px 12px 0}
+.quote-personal p{font-family:'Space Grotesk';font-size:16.5px;font-style:italic;color:var(--txt);margin-bottom:8px}
+.quote-personal cite{font-style:normal;font-size:13px;color:var(--accent);letter-spacing:.3px}
 @media(max-width:720px){.about-row{flex-direction:column;align-items:flex-start;gap:24px}.portrait{width:clamp(160px,55vw,220px)}}
 
 /* SKILLS BARS */
