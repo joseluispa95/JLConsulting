@@ -119,7 +119,7 @@ h2.title{font-family:'Space Grotesk';font-size:clamp(28px,4vw,44px);font-weight:
 .grid-4{grid-template-columns:repeat(4,1fr)}
 .card{
   background:var(--panel);border:1px solid var(--panel-brd);border-radius:18px;padding:30px 26px;
-  backdrop-filter:blur(12px);transition:.35s;position:relative;overflow:hidden
+  backdrop-filter:blur(12px);transition:transform .35s,border-color .35s,box-shadow .35s;position:relative;overflow:hidden
 }
 .card::before{content:'';position:absolute;inset:0;border-radius:18px;padding:1px;background:linear-gradient(135deg,transparent,rgba(77,225,255,.4),transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:.35s}
 .card:hover{transform:translateY(-6px);border-color:transparent}
@@ -185,7 +185,7 @@ h2.title{font-family:'Space Grotesk';font-size:clamp(28px,4vw,44px);font-weight:
 .proj{
   border-radius:18px;overflow:hidden;position:relative;min-height:280px;
   border:1px solid var(--panel-brd);background:var(--panel);backdrop-filter:blur(12px);
-  display:flex;flex-direction:column;justify-content:flex-end;padding:26px;transition:.35s
+  display:flex;flex-direction:column;justify-content:flex-end;padding:26px;transition:transform .35s,border-color .35s,box-shadow .35s
 }
 .proj .visual{position:absolute;inset:0;z-index:0;opacity:.55;transition:.4s}
 .proj:hover{transform:translateY(-6px);border-color:var(--accent)}
@@ -307,6 +307,7 @@ footer a{color:var(--accent);text-decoration:none}
 :root[data-theme="light"] .lang-toggle button.active,
 :root[data-theme="light"] .theme-toggle button.active{color:#fff}
 /* Las tarjetas de proyecto conservan su estética oscura (llevan imagen de fondo) */
+:root[data-theme="light"] .proj{background:rgba(12,18,36,0.92);border-color:rgba(30,55,110,.20)}
 :root[data-theme="light"] .proj h3{color:#f2f6ff}
 :root[data-theme="light"] .proj p{color:#c9d6ec}
 :root[data-theme="light"] .proj .tag,
