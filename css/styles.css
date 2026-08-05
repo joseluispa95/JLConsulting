@@ -50,8 +50,8 @@ nav.scrolled{background:rgba(5,7,15,.9);border-bottom:1px solid var(--panel-brd)
 .logo-mark .lm-core{animation:pulse 2.6s infinite}
 .logo-mark .lm-node{animation:pulse 3.4s infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
-.nav-links{display:flex;align-items:center;gap:28px}
-.nav-links a{color:var(--txt-dim);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.3px;transition:.25s;position:relative}
+.nav-links{display:flex;align-items:center;gap:22px}
+.nav-links a{color:var(--txt-dim);text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.3px;transition:.25s;position:relative;white-space:nowrap}
 .nav-links a:hover{color:var(--accent)}
 .nav-links a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--accent);transition:.25s;box-shadow:0 0 8px var(--accent)}
 .nav-links a:hover::after{width:100%}
@@ -250,14 +250,19 @@ footer a{color:var(--accent);text-decoration:none}
 .reveal{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 
+/* Menú hamburguesa: móvil horizontal y tablets (nav con muchos enlaces) */
+@media(max-width:1080px){
+  .burger{display:block}
+  .nav-links{position:fixed;inset:64px 12px auto auto;width:240px;max-width:calc(100vw - 24px);flex-direction:column;align-items:stretch;background:rgba(8,12,24,.97);border:1px solid var(--panel-brd);border-radius:16px;padding:22px;gap:18px;transform:translateY(-14px);opacity:0;pointer-events:none;transition:.3s}
+  .nav-links.open{transform:none;opacity:1;pointer-events:auto}
+  .nav-links a.nav-cta{text-align:center}
+  .lang-toggle{align-self:flex-start}
+}
 @media(max-width:900px){
   .grid-3,.grid-4,.proj-grid{grid-template-columns:1fr 1fr}
   .skills-wrap,.contact-wrap{grid-template-columns:1fr}
 }
 @media(max-width:640px){
-  .nav-links{position:fixed;inset:64px 12px auto 12px;flex-direction:column;background:rgba(8,12,24,.97);border:1px solid var(--panel-brd);border-radius:16px;padding:22px;gap:20px;transform:translateY(-14px);opacity:0;pointer-events:none;transition:.3s}
-  .nav-links.open{transform:none;opacity:1;pointer-events:auto}
-  .burger{display:block}
   .grid-3,.grid-4,.proj-grid{grid-template-columns:1fr}
   .hero-stats{gap:26px}
 }
