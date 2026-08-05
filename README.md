@@ -75,3 +75,4 @@ Cada `git push` a `main` actualiza la web automáticamente.
 - El formulario de contacto envía el mensaje directamente a tu email vía Web3Forms (AJAX, sin backend propio). Incluye honeypot anti-spam.
 - Botones de WhatsApp (con mensaje prerredactado, adaptado al idioma) y Calendly en la sección de contacto, más un botón flotante de WhatsApp.
 - Textos ES/EN mediante atributos `data-es` / `data-en`; el idioma se cambia con los botones ES/EN de la barra.
+- Selector de **tema claro/oscuro** (interruptor ☀/☾ en la barra). Por defecto oscuro; recuerda la elección en `localStorage` y se aplica antes de pintar (sin parpadeo). El fondo animado se recolorea según el tema.

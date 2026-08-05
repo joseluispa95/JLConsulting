@@ -63,7 +63,11 @@ nav.scrolled{background:rgba(5,7,15,.9);border-bottom:1px solid var(--panel-brd)
   font-size:12.5px;padding:7px 13px;cursor:pointer;transition:.2s;letter-spacing:.5px
 }
 .lang-toggle button.active{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#04060d}
-.burger{display:none;background:none;border:none;color:#fff;font-size:26px;cursor:pointer}
+.theme-toggle{display:flex;border:1px solid var(--panel-brd);border-radius:30px;overflow:hidden;background:rgba(255,255,255,.03)}
+.theme-toggle button{background:none;border:none;color:var(--txt-dim);padding:6px 10px;cursor:pointer;transition:.2s;display:flex;align-items:center;justify-content:center}
+.theme-toggle button svg{width:15px;height:15px}
+.theme-toggle button.active{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#04060d}
+.burger{display:none;background:none;border:none;color:var(--txt);font-size:26px;cursor:pointer}
 .nav-links a.nav-cta{color:#04060d;background:linear-gradient(135deg,var(--accent),var(--accent-2));padding:8px 16px;border-radius:9px;font-weight:600}
 .nav-links a.nav-cta::after{display:none}
 .nav-links a.nav-cta:hover{color:#04060d;transform:translateY(-1px);box-shadow:0 8px 22px rgba(77,225,255,.35)}
@@ -266,3 +270,46 @@ footer a{color:var(--accent);text-decoration:none}
   .grid-3,.grid-4,.proj-grid{grid-template-columns:1fr}
   .hero-stats{gap:26px}
 }
+
+/* ============================================================
+   TEMA CLARO
+   ============================================================ */
+:root[data-theme="light"]{
+  --bg:#eef2f8;
+  --bg-2:#e2e8f2;
+  --panel:rgba(255,255,255,0.72);
+  --panel-brd:rgba(30,55,110,0.16);
+  --txt:#0f1a33;
+  --txt-dim:#51607d;
+  --accent:#0891b2;
+  --accent-2:#6d28d9;
+  --accent-3:#0e9488;
+  --glow:0 0 24px rgba(8,145,178,.20);
+}
+:root[data-theme="light"] .bg-gradient{
+  background:
+    radial-gradient(1200px 600px at 78% -5%, rgba(124,92,255,.10), transparent 60%),
+    radial-gradient(900px 500px at 10% 100%, rgba(14,148,136,.08), transparent 55%),
+    linear-gradient(180deg, rgba(240,244,250,.15), rgba(238,242,248,.72));
+}
+:root[data-theme="light"] nav{background:linear-gradient(180deg,rgba(240,244,250,.85),rgba(240,244,250,0))}
+:root[data-theme="light"] nav.scrolled{background:rgba(240,244,250,.94);border-bottom-color:var(--panel-brd)}
+:root[data-theme="light"] .lang-toggle,
+:root[data-theme="light"] .theme-toggle,
+:root[data-theme="light"] .tt{background:rgba(15,26,51,.04)}
+:root[data-theme="light"] .btn-ghost,
+:root[data-theme="light"] form input,
+:root[data-theme="light"] form textarea{background:rgba(15,26,51,.03)}
+:root[data-theme="light"] .bar{background:rgba(15,26,51,.08)}
+/* Texto oscuro sobre los degradados de acento en modo claro */
+:root[data-theme="light"] .btn-primary,
+:root[data-theme="light"] .nav-links a.nav-cta,
+:root[data-theme="light"] .lang-toggle button.active,
+:root[data-theme="light"] .theme-toggle button.active{color:#fff}
+/* Las tarjetas de proyecto conservan su estética oscura (llevan imagen de fondo) */
+:root[data-theme="light"] .proj h3{color:#f2f6ff}
+:root[data-theme="light"] .proj p{color:#c9d6ec}
+:root[data-theme="light"] .proj .tag,
+:root[data-theme="light"] .proj .badge{color:#5fe6c8}
+:root[data-theme="light"] .proj .plink{color:#7fe3ff}
+:root[data-theme="light"] .float-wa svg{fill:#fff}
