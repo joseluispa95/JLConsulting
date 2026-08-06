@@ -292,8 +292,9 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   draw();
 })();
 
-/* ---------- PROJECT MINI-VISUALS ---------- */
+/* ---------- PROJECT MINI-VISUALS (ocultos: las tarjetas ahora son planas) ---------- */
 document.querySelectorAll('canvas.visual').forEach(cv=>{
+  if(getComputedStyle(cv).display==='none') return; // no animar canvas ocultos
   const ctx=cv.getContext('2d');
   const type=cv.dataset.viz;
   function fit(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;}
