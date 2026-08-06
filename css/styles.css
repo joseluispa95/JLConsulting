@@ -228,7 +228,7 @@ form button:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .qa{display:inline-flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-weight:600;font-size:14px;
   text-decoration:none;padding:12px 18px;border-radius:12px;border:1px solid var(--panel-brd);transition:.28s;color:var(--txt)}
 .qa svg{width:20px;height:20px;flex-shrink:0}
-.qa-wa{background:rgba(37,211,102,.12);border-color:rgba(37,211,102,.4);color:#8affb0}
+.qa-wa{background:rgba(37,211,102,.12);border-color:rgba(37,211,102,.4);color:#1DA851}
 .qa-wa svg{fill:#1DA851;stroke:none}
 .qa-wa:hover{background:rgba(37,211,102,.22);transform:translateY(-3px)}
 .qa-cal{background:rgba(77,225,255,.1)}
