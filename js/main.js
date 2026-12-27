@@ -204,8 +204,8 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
   function pal(){
     return document.documentElement.getAttribute('data-theme')==='light'
-      ? {star:'rgba(30,70,140,', halo:'rgba(30,110,200,', line:'rgba(40,90,180,0.34)', rim:'rgba(109,40,217,0.45)', sat:'rgba(13,148,136,'}
-      : {star:'rgba(200,225,255,', halo:'rgba(77,225,255,', line:'rgba(90,170,255,0.28)', rim:'rgba(124,92,255,0.5)', sat:'rgba(56,255,206,'};
+      ? {star:'rgba(15,118,110,', halo:'rgba(43,179,163,', line:'rgba(15,118,110,0.34)', rim:'rgba(11,31,51,0.45)', sat:'rgba(242,165,65,'}
+      : {star:'rgba(247,243,234,', halo:'rgba(43,179,163,', line:'rgba(43,179,163,0.38)', rim:'rgba(43,179,163,0.65)', sat:'rgba(242,165,65,'};
   }
   let t=0;
   function draw(){
